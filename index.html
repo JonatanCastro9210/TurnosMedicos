@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Turnos Medicos</title>
+    <link rel="stylesheet" href="assets/styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <link href="https://cdn.jsdelivr.net/npm/vanilla-calendar-pro/styles/index.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/vanilla-calendar-pro/index.js" defer></script>
+    <script src="js/app.js"></script>
+    
+</head>
+<body style="display: flex; align-items: start">
+    <div class="container">
+    <h1>Gestion de Turnos</h1>
+    
+    <section class="formulario">
+        <form id="turno-form" class="formulario">
+        <h2>Reservar Turno</h2>
+        <form id="formTurno">
+        <imput type="text" id="paciente" placeholder="Nombre del Paciente" required></imput>
+        <select id="especialidad" required>
+            <option value="">Seleccione la Especialidad</option>
+            <option value="cardiologia">Cardiologia</option>
+            <option value="dermatologia">Dermatologia</option>
+            <option value="odontologia">Odontologia</option>
+            <option value="clinico">Clinico</option>
+        </select>
+        <div id="calendar"></div>
+        <input type="hidden" id="fecha" required>
+        <input type="text" id="paciente" value="Rodrigo" required></input>
+        <button type="submit">Reservar Turno</button>
+    </input></form>
+    <section class="busqueda">
+        <h2>Buscar turno</h2>
+        <input type="text" id="buscarPaciente" placeholder="Buscar por Nombre" required></input>
+        <button id="buscar">Buscar</button>
+        <button id="btnOrdenar">Ordenar por fecha</button>
+    </section>
+    <section>
+        <h3>Lista de Turnos</h3>
+        <ul id="turno-list"></ul>
+    </section>
+    <p id="feedback"></p>
+</div>
+    </section>
+    
+</body>
+</html>
